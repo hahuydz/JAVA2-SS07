@@ -1,0 +1,8 @@
+package GIOI.BAI1;
+
+public class MomoPayment implements EWalletPayable {
+    @Override
+    public void paymentProcess(int amount) {
+        System.out.println("Xử lý thanh toán MOMO: "+amount+" - Thành công");
+    }
+}
